@@ -1,0 +1,314 @@
+{
+  "generatedAt": "2026-07-14T09:31:33.067Z",
+  "stats": {
+    "tablesProcessed": 8,
+    "measuresTranslated": 6,
+    "measuresFallback": 0,
+    "visualsMapped": 24,
+    "visualsUnsupported": 0,
+    "visualsSkipped": 3,
+    "visualsFallback": 0,
+    "relationshipsCreated": 7,
+    "pagesCreated": 1,
+    "validationErrors": 0,
+    "tablesWithLiveSource": 7,
+    "tablesWithSampleFallback": 1,
+    "qlikAssociationsDetected": 7,
+    "relationshipsSkipped": 0,
+    "relationshipsDuplicate": 0,
+    "relationshipsDeactivated": 0,
+    "relationshipsCardinalityUnresolved": 0,
+    "syntheticKeysDetected": 1,
+    "visualsDuplicate": 0
+  },
+  "entries": [
+    {
+      "timestamp": "2026-07-14T09:31:33.027Z",
+      "level": "INFO",
+      "category": "RELATIONSHIP",
+      "item": "relationship-5",
+      "message": "Synthetic key resolved — composite field \"BusinessEntityID-SalesPersonID\" mapped to SalesOrderHeader.SalesPersonID -> SalesPerson.BusinessEntityID",
+      "detail": "Composite association split into original fields: BusinessEntityID, SalesPersonID"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.027Z",
+      "level": "INFO",
+      "category": "RELATIONSHIP",
+      "item": "relationship-5",
+      "message": "Relationship column type mismatch reconciled — SalesOrderHeader.SalesPersonID was string, SalesPerson.BusinessEntityID was int64, both set to int64",
+      "detail": "One side had fallen back to the sample-inference default; the other side's Qlik-tag-resolved type was adopted."
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.034Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "8802d4df-dba0-4dcf-bad0-099f8a4b6c54",
+      "message": "Qlik object \"OrderDate\" (listbox) is not placed on any sheet — excluded from migration",
+      "detail": "Only visuals placed on a real Qlik sheet are migrated; this object exists in the app but was never added to a sheet."
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.034Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "c3c7b797-a84b-4096-a982-a517770bec4a",
+      "message": "Qlik object \"Product Name\" (listbox) is not placed on any sheet — excluded from migration",
+      "detail": "Only visuals placed on a real Qlik sheet are migrated; this object exists in the app but was never added to a sheet."
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.034Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "1861dc7b-18f6-48c9-b933-caa1095a337e",
+      "message": "Qlik object \"Subcategory\" (listbox) is not placed on any sheet — excluded from migration",
+      "detail": "Only visuals placed on a real Qlik sheet are migrated; this object exists in the app but was never added to a sheet."
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.040Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "pages",
+      "message": "[REPORT] Building 1 page(s): ReportSection1=\"Sheet 1\"",
+      "detail": null
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.041Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "GbmPpjx",
+      "message": "[FIELD] Visual \"GbmPpjx\" has no resolvable table from its fields — defaulted to first table \"Product\"",
+      "detail": "dimensions: []"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.041Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "6c0bcd245e6344ec8c88",
+      "message": "[VISUAL] Created card visual — pos {x:200, y:83, w:153, h:79}",
+      "detail": "sourceQlikVisualId=GbmPpjx sourceQlikSheetId=tjNh sourceQlikVisualType=kpi sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.042Z",
+      "level": "INFO",
+      "category": "VISUAL",
+      "item": "dzBw",
+      "message": "[FIELD] Ambiguous field \"OrderDate\" resolved via relationship to \"Calendar\" (one side)",
+      "detail": "Candidates were: SalesOrderHeader, Calendar"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.043Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "3c4b42be723147e88c1c",
+      "message": "[VISUAL] Created slicer visual — pos {x:9, y:64, w:113, h:64}",
+      "detail": "sourceQlikVisualId=dzBw sourceQlikSheetId=tjNh sourceQlikVisualType=filterpane sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.043Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "3da5dcb40c3d435096d4",
+      "message": "[VISUAL] Created slicer visual — pos {x:9, y:155, w:113, h:64}",
+      "detail": "sourceQlikVisualId=JPFfjk sourceQlikSheetId=tjNh sourceQlikVisualType=filterpane sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.043Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "PBmxPvX",
+      "message": "[FIELD] Visual \"PBmxPvX\" has no resolvable table from its fields — defaulted to first table \"Product\"",
+      "detail": "dimensions: []"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.043Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "2783dfa4d03640019f8e",
+      "message": "[VISUAL] Created card visual — pos {x:417, y:83, w:153, h:71}",
+      "detail": "sourceQlikVisualId=PBmxPvX sourceQlikSheetId=tjNh sourceQlikVisualType=kpi sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.043Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "SaeEXmJ",
+      "message": "[FIELD] Visual \"SaeEXmJ\" has no resolvable table from its fields — defaulted to first table \"Product\"",
+      "detail": "dimensions: []"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.043Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "88b4a255c6074c5795ab",
+      "message": "[VISUAL] Created card visual — pos {x:882, y:86, w:141, h:75}",
+      "detail": "sourceQlikVisualId=SaeEXmJ sourceQlikSheetId=tjNh sourceQlikVisualType=kpi sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.043Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "bd3c76669fb14087a19f",
+      "message": "[VISUAL] Created slicer visual — pos {x:10, y:251, w:113, h:71}",
+      "detail": "sourceQlikVisualId=YDMsLg sourceQlikSheetId=tjNh sourceQlikVisualType=filterpane sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.044Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "7571c38e1f1e4152936a",
+      "message": "[VISUAL] Created donutChart visual — pos {x:160, y:197, w:506, h:209}",
+      "detail": "sourceQlikVisualId=HHxgmbM sourceQlikSheetId=tjNh sourceQlikVisualType=piechart sourceQlikTitle=\"Category Vs Amount\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.044Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "1ccf50d7eeb941a4ae2a",
+      "message": "[VISUAL] Created areaChart visual — pos {x:160, y:450, w:1093, h:240}",
+      "detail": "sourceQlikVisualId=PCsyf sourceQlikSheetId=tjNh sourceQlikVisualType=areachart sourceQlikTitle=\"Revenue Trend\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.044Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "bac676a9a7054cf2ae54",
+      "message": "[VISUAL] Created clusteredBarChart visual — pos {x:693, y:210, w:560, h:210}",
+      "detail": "sourceQlikVisualId=sePpw sourceQlikSheetId=tjNh sourceQlikVisualType=barchart sourceQlikTitle=\"SubCategory Vs Total Amount\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.044Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "pjGuEm",
+      "message": "[FIELD] Visual \"pjGuEm\" has no resolvable table from its fields — defaulted to first table \"Product\"",
+      "detail": "dimensions: []"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.044Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "2784272cdf0945d78c42",
+      "message": "[VISUAL] Created textbox visual — pos {x:145, y:8, w:1118, h:56}",
+      "detail": "sourceQlikVisualId=pjGuEm sourceQlikSheetId=tjNh sourceQlikVisualType=sn-text sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.044Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "KZEhsd",
+      "message": "[FIELD] Visual \"KZEhsd\" has no resolvable table from its fields — defaulted to first table \"Product\"",
+      "detail": "dimensions: []"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.044Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "151d291ec7904f40a8a2",
+      "message": "[VISUAL] Created card visual — pos {x:650, y:86, w:144, h:71}",
+      "detail": "sourceQlikVisualId=KZEhsd sourceQlikSheetId=tjNh sourceQlikVisualType=kpi sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.045Z",
+      "level": "WARNING",
+      "category": "VISUAL",
+      "item": "zSczQ",
+      "message": "[FIELD] Visual \"zSczQ\" has no resolvable table from its fields — defaulted to first table \"Product\"",
+      "detail": "dimensions: []"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.045Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "37658fe0f4e24e40b0a9",
+      "message": "[VISUAL] Created card visual — pos {x:1111, y:79, w:141, h:87}",
+      "detail": "sourceQlikVisualId=zSczQ sourceQlikSheetId=tjNh sourceQlikVisualType=kpi sourceQlikTitle=\"\" fallbackUsed=false"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.046Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "ReportSection1",
+      "message": "[REPORT] Created page \"Sheet 1\" (ReportSection1) with 12 visual(s)",
+      "detail": null
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.047Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "validation",
+      "message": "[VALIDATION] report.json valid — reportVersionAtImport present — 1 page(s), 12 visual(s)",
+      "detail": null
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.052Z",
+      "level": "INFO",
+      "category": "SOURCE",
+      "item": "Product",
+      "message": "[SOURCE] Live connection detected — LIB CONNECT TO 'Microsoft_SQL_Server_UIAP-S-SQL-01V' → AdventureWorksMar2022.Production.Product",
+      "detail": "Parsed server: UIAP-S-SQL-01V"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.053Z",
+      "level": "INFO",
+      "category": "SOURCE",
+      "item": "ProductSubcategory",
+      "message": "[SOURCE] Live connection detected — LIB CONNECT TO 'Microsoft_SQL_Server_UIAP-S-SQL-01V' → AdventureWorksMar2022.Production.ProductSubcategory",
+      "detail": "Parsed server: UIAP-S-SQL-01V"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.053Z",
+      "level": "INFO",
+      "category": "SOURCE",
+      "item": "Customer",
+      "message": "[SOURCE] Live connection detected — LIB CONNECT TO 'Microsoft_SQL_Server_UIAP-S-SQL-01V' → AdventureWorksMar2022.Sales.Customer",
+      "detail": "Parsed server: UIAP-S-SQL-01V"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.053Z",
+      "level": "INFO",
+      "category": "SOURCE",
+      "item": "SalesOrderDetail",
+      "message": "[SOURCE] Live connection detected — LIB CONNECT TO 'Microsoft_SQL_Server_UIAP-S-SQL-01V' → AdventureWorksMar2022.Sales.SalesOrderDetail",
+      "detail": "Parsed server: UIAP-S-SQL-01V"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.054Z",
+      "level": "INFO",
+      "category": "SOURCE",
+      "item": "SalesOrderHeader",
+      "message": "[SOURCE] Live connection detected — LIB CONNECT TO 'Microsoft_SQL_Server_UIAP-S-SQL-01V' → AdventureWorksMar2022.Sales.SalesOrderHeader",
+      "detail": "Parsed server: UIAP-S-SQL-01V"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.054Z",
+      "level": "INFO",
+      "category": "SOURCE",
+      "item": "SalesPerson",
+      "message": "[SOURCE] Live connection detected — LIB CONNECT TO 'Microsoft_SQL_Server_UIAP-S-SQL-01V' → AdventureWorksMar2022.Sales.SalesPerson",
+      "detail": "Parsed server: UIAP-S-SQL-01V"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.061Z",
+      "level": "WARNING",
+      "category": "SOURCE",
+      "item": "Calendar",
+      "message": "[SOURCE] No external connection string found in the Qlik load script for \"Calendar\" — partition uses 1127 row(s) extracted live from Qlik via the Engine API",
+      "detail": "This is real data pulled from the Qlik app (not fabricated), but it is a snapshot, not a live connection. Replace the Source step with the original system once confirmed."
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.061Z",
+      "level": "INFO",
+      "category": "SOURCE",
+      "item": "ProductCategory",
+      "message": "[SOURCE] Live connection detected — LIB CONNECT TO 'Microsoft_SQL_Server_UIAP-S-SQL-01V' → AdventureWorksMar2022.Production.ProductCategory",
+      "detail": "Parsed server: UIAP-S-SQL-01V"
+    },
+    {
+      "timestamp": "2026-07-14T09:31:33.064Z",
+      "level": "INFO",
+      "category": "REPORT",
+      "item": "zip-validation",
+      "message": "[VALIDATION] ZIP: PASS | PBIR pages: 1 | PBIR visuals: 12",
+      "detail": null
+    }
+  ]
+}

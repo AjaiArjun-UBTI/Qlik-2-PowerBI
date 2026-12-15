@@ -1,0 +1,234 @@
+{
+  "id": "8377b32c16bf46759b36",
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": 2,
+      "items": [
+        {
+          "type": 202,
+          "name": "CY24SU05",
+          "path": "BaseThemes/CY24SU05.json"
+        }
+      ],
+      "disabled": false
+    }
+  ],
+  "sections": [
+    {
+      "name": "ReportSection1",
+      "displayName": "Sheet 1",
+      "ordinal": 0,
+      "displayOption": 1,
+      "height": 1670,
+      "width": 1280,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 20,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"c02cd53e760b4f0dba98\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":20,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{}}}",
+          "filters": "[]",
+          "query": "{}",
+          "dataTransforms": "{}"
+        },
+        {
+          "x": 440,
+          "y": 20,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"055365982a2446fd8fce\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":20,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"slicer\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Field\":[{\"queryRef\":\"SalesOrderHeader.OrderDate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"OrderDate\"},\"Name\":\"SalesOrderHeader.OrderDate\"}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"OrderDate\"},\"Name\":\"SalesOrderHeader.OrderDate\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"SalesOrderHeader.OrderDate\",\"displayName\":\"OrderDate\",\"roles\":{\"Field\":0}}],\"projectionOrdering\":{\"Field\":[0]}}"
+        },
+        {
+          "x": 860,
+          "y": 20,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"68320e096f034be88bff\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":20,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"slicer\",\"drillFilterOtherVisuals\":true,\"projections\":{}}}",
+          "filters": "[]",
+          "query": "{}",
+          "dataTransforms": "{}"
+        },
+        {
+          "x": 20,
+          "y": 350,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"4196737283fc4f41b7d5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":350,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Sales Amount\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Total Sales Amount\"},\"Name\":\"_Measures.Total Sales Amount\"}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Total Sales Amount\"},\"Name\":\"_Measures.Total Sales Amount\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"_Measures.Total Sales Amount\",\"displayName\":\"Total Sales Amount\",\"roles\":{\"Values\":0}}],\"projectionOrdering\":{\"Values\":[0]}}"
+        },
+        {
+          "x": 440,
+          "y": 350,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"c8500fd36c1f4030b9ca\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":350,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":4}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Number of Sales Orders\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Number of Sales Orders\"},\"Name\":\"_Measures.Number of Sales Orders\"}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Number of Sales Orders\"},\"Name\":\"_Measures.Number of Sales Orders\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"_Measures.Number of Sales Orders\",\"displayName\":\"Number of Sales Orders\",\"roles\":{\"Values\":0}}],\"projectionOrdering\":{\"Values\":[0]}}"
+        },
+        {
+          "x": 860,
+          "y": 350,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"37eccf426c5b4004a2af\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":350,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":5}}],\"singleVisual\":{\"visualType\":\"slicer\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Field\":[{\"queryRef\":\"Product.Name\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"Product\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Name\"},\"Name\":\"Product.Name\"}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"Product\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Name\"},\"Name\":\"Product.Name\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"Product.Name\",\"displayName\":\"Name\",\"roles\":{\"Field\":0}}],\"projectionOrdering\":{\"Field\":[0]}}"
+        },
+        {
+          "x": 20,
+          "y": 680,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"4b9b92a196c44272bf6f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":680,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":6}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"Product.Name\"}],\"Y\":[{\"queryRef\":\"_Measures.Total Sales Amount\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"Product\",\"Type\":0},{\"Name\":\"b\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Name\"},\"Name\":\"Product.Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Total Sales Amount\"},\"Name\":\"_Measures.Total Sales Amount\"}]},\"objects\":{\"title\":[{\"properties\":{\"titleText\":{\"expr\":{\"Literal\":{\"Value\":\"'Category Vs Amount'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"Product\",\"Type\":0},{\"Name\":\"b\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Name\"},\"Name\":\"Product.Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Total Sales Amount\"},\"Name\":\"_Measures.Total Sales Amount\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"Product.Name\",\"displayName\":\"Name\",\"roles\":{\"Category\":0}},{\"queryRef\":\"_Measures.Total Sales Amount\",\"displayName\":\"Total Sales Amount\",\"roles\":{\"Y\":1}}],\"projectionOrdering\":{\"Category\":[0],\"Y\":[1]}}"
+        },
+        {
+          "x": 440,
+          "y": 680,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"f2f4255025c349fd8796\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":680,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":7}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Category\":[{\"queryRef\":\"Calendar.MonthYear\"}],\"Y\":[{\"queryRef\":\"_Measures.Total Sales Amount\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"Calendar\",\"Type\":0},{\"Name\":\"b\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"MonthYear\"},\"Name\":\"Calendar.MonthYear\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Total Sales Amount\"},\"Name\":\"_Measures.Total Sales Amount\"}]},\"objects\":{\"title\":[{\"properties\":{\"titleText\":{\"expr\":{\"Literal\":{\"Value\":\"'Revenue Trend'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"Calendar\",\"Type\":0},{\"Name\":\"b\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"MonthYear\"},\"Name\":\"Calendar.MonthYear\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"b\"}},\"Property\":\"Total Sales Amount\"},\"Name\":\"_Measures.Total Sales Amount\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"Calendar.MonthYear\",\"displayName\":\"MonthYear\",\"roles\":{\"Category\":0}},{\"queryRef\":\"_Measures.Total Sales Amount\",\"displayName\":\"Total Sales Amount\",\"roles\":{\"Y\":1}}],\"projectionOrdering\":{\"Category\":[0],\"Y\":[1]}}"
+        },
+        {
+          "x": 860,
+          "y": 680,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"917801af684244f1a963\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":680,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":8}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Sales Amount\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Total Sales Amount\"},\"Name\":\"_Measures.Total Sales Amount\"}]},\"objects\":{\"title\":[{\"properties\":{\"titleText\":{\"expr\":{\"Literal\":{\"Value\":\"'SubCategory Vs Total Amount'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Total Sales Amount\"},\"Name\":\"_Measures.Total Sales Amount\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"_Measures.Total Sales Amount\",\"displayName\":\"Total Sales Amount\",\"roles\":{\"Values\":0}}],\"projectionOrdering\":{\"Values\":[0]}}"
+        },
+        {
+          "x": 20,
+          "y": 1010,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"fb299611474c49f39d7d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":1010,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":9}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{}}}",
+          "filters": "[]",
+          "query": "{}",
+          "dataTransforms": "{}"
+        },
+        {
+          "x": 440,
+          "y": 1010,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"390ad1dd82a54838997a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":1010,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":10}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Quantity Sold\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Total Quantity Sold\"},\"Name\":\"_Measures.Total Quantity Sold\"}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"Total Quantity Sold\"},\"Name\":\"_Measures.Total Quantity Sold\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"_Measures.Total Quantity Sold\",\"displayName\":\"Total Quantity Sold\",\"roles\":{\"Values\":0}}],\"projectionOrdering\":{\"Values\":[0]}}"
+        },
+        {
+          "x": 860,
+          "y": 1010,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"c8ba3558fb7045e9a17c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":1010,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":11}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{}}}",
+          "filters": "[]",
+          "query": "{}",
+          "dataTransforms": "{}"
+        },
+        {
+          "x": 20,
+          "y": 1340,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"93c72b9b903f4cfe8111\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":1340,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":12}}],\"singleVisual\":{\"visualType\":\"card\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.(YTD) Sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"(YTD) Sales\"},\"Name\":\"_Measures.(YTD) Sales\"}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"(YTD) Sales\"},\"Name\":\"_Measures.(YTD) Sales\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"_Measures.(YTD) Sales\",\"displayName\":\"(YTD) Sales\",\"roles\":{\"Values\":0}}],\"projectionOrdering\":{\"Values\":[0]}}"
+        }
+      ],
+      "filters": "[]",
+      "config": "{\"relationships\":[],\"selectedFilters\":[],\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}"
+    },
+    {
+      "name": "ReportSection2",
+      "displayName": "Migrated from Qlik",
+      "ordinal": 1,
+      "displayOption": 1,
+      "height": 720,
+      "width": 1280,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 20,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"6f3b29c69388409985ce\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":20,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"drillFilterOtherVisuals\":true,\"projections\":{}}}",
+          "filters": "[]",
+          "query": "{}",
+          "dataTransforms": "{}"
+        },
+        {
+          "x": 440,
+          "y": 20,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"ced5b8369a8f44e8b170\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":20,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"slicer\",\"drillFilterOtherVisuals\":true,\"projections\":{\"Field\":[{\"queryRef\":\"SalesOrderHeader.OrderDate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"OrderDate\"},\"Name\":\"SalesOrderHeader.OrderDate\"}]},\"objects\":{\"title\":[{\"properties\":{\"titleText\":{\"expr\":{\"Literal\":{\"Value\":\"'OrderDate'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "query": "{\"Version\":2,\"From\":[{\"Name\":\"a\",\"Entity\":\"SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"a\"}},\"Property\":\"OrderDate\"},\"Name\":\"SalesOrderHeader.OrderDate\"}]}",
+          "dataTransforms": "{\"selects\":[{\"queryRef\":\"SalesOrderHeader.OrderDate\",\"displayName\":\"OrderDate\",\"roles\":{\"Field\":0}}],\"projectionOrdering\":{\"Field\":[0]}}"
+        },
+        {
+          "x": 860,
+          "y": 20,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"e39abfbbf406492db4a7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":20,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"slicer\",\"drillFilterOtherVisuals\":true,\"projections\":{},\"objects\":{\"title\":[{\"properties\":{\"titleText\":{\"expr\":{\"Literal\":{\"Value\":\"'Product Name'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "query": "{}",
+          "dataTransforms": "{}"
+        },
+        {
+          "x": 20,
+          "y": 350,
+          "z": 5000,
+          "width": 400,
+          "height": 310,
+          "config": "{\"name\":\"1714dd6c73454cb1934d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":350,\"z\":5000,\"height\":310,\"width\":400,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"slicer\",\"drillFilterOtherVisuals\":true,\"projections\":{},\"objects\":{\"title\":[{\"properties\":{\"titleText\":{\"expr\":{\"Literal\":{\"Value\":\"'Subcategory'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "query": "{}",
+          "dataTransforms": "{}"
+        }
+      ],
+      "filters": "[]",
+      "config": "{\"relationships\":[],\"selectedFilters\":[],\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}"
+    }
+  ],
+  "config": "{\"version\":\"5.55\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU05\",\"reportVersionAtImport\":\"5.55\",\"type\":\"SharedResources\"}}}",
+  "filters": "[]",
+  "layoutOptimization": 0,
+  "publicCustomVisuals": []
+}

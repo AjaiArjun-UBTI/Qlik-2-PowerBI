@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "QliktoPowerBI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "816d7d80-948c-44fb-b2e0-4839ac761022"
+  }
+}

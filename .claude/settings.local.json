@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType File \"c:\\\\Users\\\\dinesh kumar.r\\\\Documents\\\\Website\\\\Website\\\\src\\\\context\\\\AppState.tsx\")"
+    ]
+  }
+}

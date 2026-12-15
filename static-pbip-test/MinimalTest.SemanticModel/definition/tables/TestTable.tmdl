@@ -1,0 +1,18 @@
+table TestTable
+
+	column Value
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TestTable = m
+		mode: import
+		source =
+			let
+			    Source = Table.FromRows({{"A"}, {"B"}}, {"Value"})
+			in
+			    Source
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,38 @@
+{
+  "name": "Model",
+  "compatibilityLevel": 1550,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "TestTable",
+        "lineageTag": "00000000-0000-0000-0000-000000000002",
+        "columns": [
+          {
+            "name": "Value",
+            "dataType": "string",
+            "lineageTag": "00000000-0000-0000-0000-000000000003",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Table.FromRows({{\"A\"},{\"B\"}}, {\"Value\"})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": []
+  }
+}
